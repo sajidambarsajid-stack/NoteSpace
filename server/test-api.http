@@ -1,0 +1,7 @@
+POST http://localhost:3000/api/notes
+Content-Type: application/json
+
+{
+  "title": "Learning Full Stack",
+  "content": "My first note created through the API."
+}
