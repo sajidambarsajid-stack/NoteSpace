@@ -124,17 +124,19 @@ Make sure PostgreSQL is running and the database is configured correctly before 
 
 ## Application Screenshots
 
+### Login Page
+![Login](NoteSpace/login-page.png)
+
 ### Dashboard
-![Dashboard](NoteSpace/dashboard.png)
+![Dashboard](NoteSpace/dashboard-1.png)
 
-### Login
-![Login](NoteSpace/login.png)
+![Dashboard](NoteSpace/dashboard-2.png)
 
-### Notes
-![Notes](NoteSpace/notes.png)
+### Notes Page
+![Notes](NoteSpace/notes-page.png)
 
-### Rich Text Editor
-![Editor](NoteSpace/editor.png)
+### Create Note
+![Create Note](NoteSpace/create-note.png)
 
 ### Calendar
 ![Calendar](NoteSpace/calendar.png)
