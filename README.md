@@ -122,6 +122,23 @@ Make sure PostgreSQL is running and the database is configured correctly before 
 
 **Never upload your `.env` file or expose database credentials and JWT secrets.**
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Login
+![Login](screenshots/login.png)
+
+### Notes
+![Notes](screenshots/notes.png)
+
+### Rich Text Editor
+![Editor](screenshots/editor.png)
+
+### Calendar
+![Calendar](screenshots/calendar.png)
+
 ## Future Improvements
 
 - Browser push notifications when the application is closed
