@@ -9,8 +9,7 @@ import DOMPurify from "dompurify";
 import "./App.css";
 import "./RichTextEditor.css";
 
-const API = "http://localhost:3000/api";
-
+const API = import.meta.env.VITE_API_URL || "http://localhost:3000/api";
 function toDateTimeLocal(value) {
   if (!value) return "";
 
